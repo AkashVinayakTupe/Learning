@@ -62,6 +62,14 @@
         font-weight: bold;
         color: #333;
     }
+    #info,#hide {
+
+padding: 10px;
+        border-radius: 20px;
+background-color: burlywood;
+color: white;
+font-weight: 500;
+    }
 </style>
 
 <body>
@@ -83,12 +91,16 @@
             </div>
         </div>
     </div>
+ 
+    <div class="butons">
     <button id="info">Show Info</button>
     <button id="hide">hide Info</button>
+    </div>
+
 </body>
 
 <script>
-    const url = "https://api.github.com/users/hiteshchoudhary";
+    const url = "https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting";
     const XHR = new XMLHttpRequest();
     let imagedata;
     XHR.open('GET', url)
@@ -112,7 +124,7 @@
             document.querySelector('#bio').innerHTML=data.bio
             document.querySelector('#followers').innerHTML=data.followers
           
-         
+         ////
 
         }
 

@@ -18,7 +18,7 @@ console.log(newObj.Fullname().age);
 //     console.log("Please Login to system");
     
     
-// }
+// }eeee
 // else{
 //     console.log(`Thankyou for login ${newObj.name}`);
     
