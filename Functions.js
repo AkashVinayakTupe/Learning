@@ -11,3 +11,13 @@ for (let i = 0; i < r; i++) {
  
     
 }
+
+
+const no=10;
+for (let i = 0; i < no.length; i++) {
+   if (no%2===0) {
+    console.log(no);
+    
+   }
+    
+}
